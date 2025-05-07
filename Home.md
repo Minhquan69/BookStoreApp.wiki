@@ -406,9 +406,6 @@ Chúng tôi rất hoan nghênh mọi đóng góp từ cộng đồng. Vui lòng:
 5. Tạo Pull Request
 
 ## Liên Hệ
-- Email: your-email@example.com
-- GitHub: [your-username](https://github.com/your-username)
-- Website: [your-website.com](https://your-website.com)
+- Email: daomquan2722004@gmail.com
+- GitHub: https://github.com/Minhquan69
 
-## License
-MIT License - Xem file [LICENSE](LICENSE) để biết thêm chi tiết. 
